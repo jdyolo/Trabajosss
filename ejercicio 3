@@ -1,0 +1,28 @@
+using UnityEngine;
+
+public class GameManager : MonoBehaviour
+{
+    // Variables públicas
+    public int vidaActual = 100;
+    public int dañoRecibido = 50;
+
+    void Start()
+    {
+        // Restar daño a la vida actual
+        int vidaRestante = vidaActual - dañoRecibido;
+
+        // Evaluaciones
+        if (vidaRestante > 30)
+        {
+            Debug.Log("Jugador estable");
+        }
+        else if (vidaRestante > 0 && vidaRestante <= 30)
+        {
+            Debug.Log("Jugador en peligro");
+        }
+        else
+        {
+            Debug.Log("Game Over");
+        }
+    }
+}
