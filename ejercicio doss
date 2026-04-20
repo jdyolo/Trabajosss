@@ -1,0 +1,17 @@
+using UnityEngine;
+
+public class GameManager : MonoBehaviour
+{
+    // Variables públicas
+    public int energiaActual = 100;
+    public int costoHabilidad = 30;
+
+    void Start()
+    {
+        // Restar el costo a la energía actual
+        int energiaRestante = energiaActual - costoHabilidad;
+
+        // Mostrar resultado
+        Debug.Log("Energía restante: " + energiaRestante);
+    }
+}
