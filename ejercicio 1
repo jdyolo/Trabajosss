@@ -1,0 +1,33 @@
+using UnityEditor.Experimental.GraphView;
+using UnityEditor.ShaderKeywordFilter;
+using UnityEngine;
+
+public class gamemanager : MonoBehaviour
+{
+
+    bool tienellave = true;
+    bool espaciodisponible = true;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        if (tienellave && espaciodisponible)
+        {
+            Debug.Log("Puedes abrir el cofre");
+
+        }
+
+        else
+        {
+            Debug.Log("No puedes abrir el cofre");
+
+        }
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
